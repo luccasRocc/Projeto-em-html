@@ -1,0 +1,10 @@
+.white_text {
+    color: white;
+    font-size: 40px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.card{
+    color: rgb(255, 255, 255);
+}
